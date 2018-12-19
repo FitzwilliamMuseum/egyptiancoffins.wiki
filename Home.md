@@ -8,6 +8,8 @@ If you are going to add, edit or administer this site, then this guide will help
 
 If you are confident with technology, then you could install locally, and if not you can edit directly on GitHub. The choice is yours.
 
+We strive to write [accessible](https://www.w3schools.com/html/html_accessibility.asp), mobile responsive websites by default. 
+
 ## How do I get started?
 
 So are you technology minded? If so go directly to [section 1](1.-Installing-Git,-Homebrew,-Jekyll) and learn how to get set up and then follow through the pages one by one.
