@@ -8,6 +8,12 @@ If you are going to add, edit or administer this site, then this guide will help
 
 If you are confident with technology, then you could install locally, and if not you can edit directly on GitHub. The choice is yours.
 
+## How do I get started?
+
+So are you technology minded? If so go directly to [section 1](1.-Installing-Git,-Homebrew,-Jekyll) and learn how to get set up and then follow through the pages one by one.
+
+If not and you just want to edit online, then go directly to [section 4](https://github.com/FitzwilliamMuseum/egyptiancoffins/wiki/4.-Editing-content-on-Github-directly) and this tells you what to do. You should also read the guide to markdown and also the sections explaining how the site fits together. 
+
 ## Why is this site on GitHub pages (gh-pages)?
 
 The Egyptian Coffins project is deployed on gh-pages with a cname domain DNS setting applied. This provides free hosting, free SSL certificates and free security features and the use of a global content delivery network. This article explains more https://blog.github.com/2018-05-01-github-pages-custom-domains-https/
